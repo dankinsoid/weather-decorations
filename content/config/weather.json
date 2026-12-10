@@ -1,0 +1,210 @@
+{
+  "snowLight": {
+    "handler": "static",
+    "name": "Light snow",
+    "types": {
+      "object": {
+        "templates": {
+          "snowLight": {
+            "animation": "snowLight",
+            "mask": [
+              "VVVVVVVVVVVV",
+              "VVVVVVVVVVVV",
+              "VVVVVVVVVVVV",
+              "VVVVVVVVVVVV",
+              "VVVVVVVVVVVV",
+              "VVVVVVVVVVVV",
+              "VVVVVVVVVVVV",
+              "VVVVVVVVVVVV",
+              "VVVVVVVVVVVV",
+              "VVVVVVVVVVVV"
+            ],
+            "zIndex": -1
+          }
+        }
+      }
+    }
+  },
+  "snowSteady": {
+    "handler": "static",
+    "name": "Steady snow",
+    "types": {
+      "object": {
+        "templates": {
+          "snowSteady": {
+            "animation": "snowSteady",
+            "mask": [
+              "VVVVVVVVVVVV",
+              "VVVVVVVVVVVV",
+              "VVVVVVVVVVVV",
+              "VVVVVVVVVVVV",
+              "VVVVVVVVVVVV",
+              "VVVVVVVVVVVV",
+              "VVVVVVVVVVVV",
+              "VVVVVVVVVVVV",
+              "VVVVVVVVVVVV",
+              "VVVVVVVVVVVV"
+            ],
+            "zIndex": -1
+          }
+        }
+      }
+    }
+  },
+  "snowHeavy": {
+    "handler": "static",
+    "name": "Heavy snow",
+    "types": {
+      "object": {
+        "templates": {
+          "snowHeavy": {
+            "animation": "snowHeavy",
+            "mask": [
+              "VVVVVVVVVVVV",
+              "VVVVVVVVVVVV",
+              "VVVVVVVVVVVV",
+              "VVVVVVVVVVVV",
+              "VVVVVVVVVVVV",
+              "VVVVVVVVVVVV",
+              "VVVVVVVVVVVV",
+              "VVVVVVVVVVVV",
+              "VVVVVVVVVVVV",
+              "VVVVVVVVVVVV"
+            ],
+            "zIndex": -1
+          }
+        }
+      }
+    }
+  },
+  "rainLight": {
+    "handler": "static",
+    "name": "Light rain",
+    "types": {
+      "object": {
+        "templates": {
+          "rainLight": {
+            "animation": "rainLight",
+            "mask": [
+              "VVVVVVVVVVVV",
+              "VVVVVVVVVVVV",
+              "VVVVVVVVVVVV",
+              "VVVVVVVVVVVV",
+              "VVVVVVVVVVVV",
+              "VVVVVVVVVVVV",
+              "VVVVVVVVVVVV",
+              "VVVVVVVVVVVV",
+              "VVVVVVVVVVVV",
+              "VVVVVVVVVVVV"
+            ],
+            "zIndex": -1
+          }
+        }
+      }
+    }
+  },
+  "rainSteady": {
+    "handler": "static",
+    "name": "Steady rain",
+    "types": {
+      "object": {
+        "templates": {
+          "rainSteady": {
+            "animation": "rainSteady",
+            "mask": [
+              "VVVVVVVVVVVV",
+              "VVVVVVVVVVVV",
+              "VVVVVVVVVVVV",
+              "VVVVVVVVVVVV",
+              "VVVVVVVVVVVV",
+              "VVVVVVVVVVVV",
+              "VVVVVVVVVVVV",
+              "VVVVVVVVVVVV",
+              "VVVVVVVVVVVV",
+              "VVVVVVVVVVVV"
+            ],
+            "zIndex": -1
+          }
+        }
+      }
+    }
+  },
+  "rainHeavy": {
+    "handler": "static",
+    "name": "Heavy rain",
+    "types": {
+      "object": {
+        "templates": {
+          "rainHeavy": {
+            "animation": "rainHeavy",
+            "mask": [
+              "VVVVVVVVVVVV",
+              "VVVVVVVVVVVV",
+              "VVVVVVVVVVVV",
+              "VVVVVVVVVVVV",
+              "VVVVVVVVVVVV",
+              "VVVVVVVVVVVV",
+              "VVVVVVVVVVVV",
+              "VVVVVVVVVVVV",
+              "VVVVVVVVVVVV",
+              "VVVVVVVVVVVV"
+            ],
+            "zIndex": -1
+          }
+        }
+      }
+    }
+  },
+  "snowArea": {
+    "handler": "static",
+    "name": "Snow Cover",
+    "types": {
+      "object": {
+        "templates": {
+          "snowArea": {
+            "animation": "snowArea",
+            "mask": [
+              "VVVVVVVVVVVV",
+              "VVVVVVVVVVVV",
+              "VVVVVVVVVVVV",
+              "VVVVVVVVVVVV",
+              "VVVVVVVVVVVV",
+              "VVVVVVVVVVVV",
+              "VVVVVVVVVVVV",
+              "VVVVVVVVVVVV",
+              "VVVVVVVVVVVV",
+              "VVVVVVVVVVVV"
+            ],
+            "zIndex": -1
+          }
+        }
+      }
+    }
+  },
+  "rainArea": {
+    "handler": "static",
+    "name": "Rain Cover",
+    "types": {
+      "object": {
+        "templates": {
+          "rainArea": {
+            "animation": "rainArea",
+            "mask": [
+              "VVVVVVVVVVVV",
+              "VVVVVVVVVVVV",
+              "VVVVVVVVVVVV",
+              "VVVVVVVVVVVV",
+              "VVVVVVVVVVVV",
+              "VVVVVVVVVVVV",
+              "VVVVVVVVVVVV",
+              "VVVVVVVVVVVV",
+              "VVVVVVVVVVVV",
+              "VVVVVVVVVVVV"
+            ],
+            "zIndex": -1
+          }
+        }
+      }
+    }
+  }
+}

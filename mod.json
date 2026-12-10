@@ -1,0 +1,13 @@
+{
+  "name": "Weather Decorations",
+  "description": "Animated, passable snow and rain decorations for adventure maps.",
+  "author": "Weather Decorations",
+  "version": "1.0.0",
+  "modType": "Graphical",
+  "compatibility": {
+    "min": "1.8.0"
+  },
+  "objects": [
+    "config/weather.json"
+  ]
+}
