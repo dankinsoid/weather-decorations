@@ -4,9 +4,11 @@ Animated snow and rain scenery for VCMI 1.8.0 and later.
 
 ## Screenshots
 
-![Snowfall around a Tower town on Weather Comparison](screenshots/snow.png)
+From **Weather on Two Levels**. Click either animation for a still frame.
 
-![Rain around a Rampart town on Weather on Two Levels](screenshots/rain.png)
+[![Snowfall along a mountain range](screenshots/snow.gif)](screenshots/snow.png)
+
+[![Rain around a Rampart town](screenshots/rain.gif)](screenshots/rain.png)
 
 ## Install
 
