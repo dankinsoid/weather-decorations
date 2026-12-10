@@ -2,6 +2,12 @@
 
 Animated snow and rain scenery for VCMI 1.8.0 and later.
 
+## Screenshots
+
+![Snowfall around a Tower town on Weather Comparison](screenshots/snow.png)
+
+![Rain around a Rampart town on Weather on Two Levels](screenshots/rain.png)
+
 ## Install
 
 Extract the archive into the VCMI user data directory's `Mods` folder. The resulting path should be `Mods/weather-decorations/mod.json`. Enable **Weather Decorations** in the VCMI Launcher and keep adventure map object animation enabled.
